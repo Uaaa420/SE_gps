@@ -1,0 +1,41 @@
+{
+    "configurations": [
+        {
+            "name": "Keil ArmClang 6",
+            "includePath": [
+                "${workspaceFolder}/Core/Inc",
+                "${workspaceFolder}/Drivers/STM32F4xx_HAL_Driver/Inc",
+                "${workspaceFolder}/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy",
+                "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/include",
+                "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2",
+                "${workspaceFolder}/Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F",
+                "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32F4xx/Include",
+                "${workspaceFolder}/Drivers/CMSIS/Include",
+                "${workspaceFolder}/BSP/Components/Common",
+                "${workspaceFolder}/BSP/Components/ili9341",
+                "${workspaceFolder}/BSP/Components/stmpe811",
+                "${workspaceFolder}/BSP/STM32F429I-Discovery",
+                "${workspaceFolder}/BSP/Utilities/Fonts",
+                "${workspaceFolder}/BSP/LCD",
+                "${workspaceFolder}/BSP/IMU",
+                "${workspaceFolder}/APP",
+                "C:/Users/alexb/AppData/Local/Keil_v5/ARM/ARMCLANG/include"
+            ],
+            "defines": [
+                "USE_HAL_DRIVER",
+                "STM32F429xx"
+            ],
+            "compilerPath": "C:/Users/alexb/AppData/Local/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+            "compilerArgs": [
+                "--target=arm-arm-none-eabi",
+                "-mcpu=cortex-m4",
+                "-mfpu=fpv4-sp-d16",
+                "-mfloat-abi=hard"
+            ],
+            "cStandard": "c99",
+            "cppStandard": "c++11",
+            "intelliSenseMode": "windows-clang-arm"
+        }
+    ],
+    "version": 4
+}

@@ -1,0 +1,25 @@
+Ejemplo de uso de la biblioteca gráfica de instrumentos de vuelo
+========================================================================================
+
+Este ejemplo muestra cómo dibujar un horizonte artificial y un indicador de rumbo
+en la pantalla TFT de la STM32F429I-Discovery. El proyecto incorpora el controlador
+del sensor inercial MPU9250 (/BSP/IMU/MPU9250.c) y la biblioteca gráfica
+(/APP/graph_imu.c).
+
+Tarea 1. Inicializa el LCD azul con pcf8574_init(), el sensor inercial con
+MPU9250_Init() y la gráfica de actitud con LCD_InitAttitude(). Después finaliza
+con osThreadExit().
+
+Tarea 2. Muestra un ejemplo de uso de la pantalla TFT integrada en la
+STM32F429I-Discovery.
+
+Tarea 3. Espera a recibir GPS_FRAME_SIZE caracteres (68) y los reenvía por UART1
+como registro de diagnóstico.
+
+Tarea 4. Escribe mensajes en las dos líneas del LCD azul.
+
+Tarea 5. Está desactivada para evitar accesos simultáneos a la pantalla compartida.
+Su ejecución en paralelo requiere gestionar la exclusión mutua.
+
+Tarea 6. Llama a LCD_DrawAcctitude(pitch, roll) para dibujar el horizonte artificial
+a partir del cabeceo y el alabeo, y a LCD_DrawHeading(heading) para mostrar el rumbo

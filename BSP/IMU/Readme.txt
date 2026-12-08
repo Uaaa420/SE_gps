@@ -1,0 +1,11 @@
+
+CODIFICACIÓN DE COLORES EN CONECTOR IMU
+
+1. VIN  (+5V)        ROJO
+2. 3v3  (NC)
+3. GND  (GND)        NEGRO    
+4. SCL  (SPI_CLK)    VERDE    (PF7)
+5. SDA  (SPI_MOSI)   GRIS     (PF9)
+6. SDO  (SPI_MISO)   VIOLETA  (PF8)
+7. NCS  (CS)         AZUL     (PF6)
+8. CSB  (NC)
